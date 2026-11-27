@@ -1,0 +1,10 @@
+{
+  "name": "saaf-hawa",
+  "version": "1.0.0",
+  "description": "Gemini-powered urban air quality assistant for families and communities",
+  "main": "src/server.js",
+  "scripts": { "start": "node src/server.js", "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "@google/genai": "^1.0.0", "express": "^4.19.2" },
+  "license": "MIT"
+}
